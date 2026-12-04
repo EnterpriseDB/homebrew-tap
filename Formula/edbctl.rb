@@ -5,22 +5,22 @@
 class Edbctl < Formula
   desc "EnterpriseDB HM edbctl CLI Tool"
   homepage "https://github.com/EnterpriseDB/homebrew-tap"
-  version "1.11.0"
+  version "1.12.0"
 
   depends_on "libpq"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://downloads.enterprisedb.com/public/homebrew-edb/raw/versions/1.11.0-1/edbctl_1.11.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-    sha256 "2b8e3f6cc498c5546a7cda4afd6d0ac7bb0279941d457939db25e510f733f314"
+    url "https://downloads.enterprisedb.com/public/homebrew-edb/raw/versions/1.12.0-1/edbctl_1.12.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+    sha256 "ee92f26be254c0605dbeed46c895721d8f4cf70835656db9b7334d7d2f68ae4a"
 
     define_method(:install) do
       bin.install "edbctl"
     end
   end
   if Hardware::CPU.arm?
-    url "https://downloads.enterprisedb.com/public/homebrew-edb/raw/versions/1.11.0-1/edbctl_1.11.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-    sha256 "e8a7e445fb4423e5869b3d7036b4c25d487a7c4cf5d0522d93544e86a46daddf"
+    url "https://downloads.enterprisedb.com/public/homebrew-edb/raw/versions/1.12.0-1/edbctl_1.12.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+    sha256 "952da6d6238de82938e8a4ac030861b937b7972b7a878e305c1a26298878a493"
 
     define_method(:install) do
       bin.install "edbctl"
